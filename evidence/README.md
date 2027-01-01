@@ -1,1 +1,1 @@
-Screenshots will be added after sensitive data is removed.
+Lab and Burp Suite screenshots, numbered in order.
